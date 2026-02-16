@@ -1,0 +1,2 @@
+alice|librarian
+bob|patron|Мастер и Маргарита,блю лок 
